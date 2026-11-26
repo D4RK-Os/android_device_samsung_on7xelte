@@ -14,6 +14,9 @@
 # limitations under the License.
 #
 
+WITH_GAPPS := false
+WITH_GMS := false
+TARGET_FACE_UNLOCK_SUPPORTED := false
 # Inherit device configuration
 $(call inherit-product, device/samsung/on7xelte/device.mk)
 
@@ -22,6 +25,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
 # Inherit some common Lineage stuff
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+
 
 # Device identifier
 PRODUCT_NAME := lineage_on7xelte
@@ -35,3 +39,6 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 	PRIVATE_BUILD_DESC="on7xeltedd-user 7.0 NRD90M G610FDDU1BRG2 release-keys"
 
 BUILD_FINGERPRINT := samsung/on7xeltedd/on7xelte:7.0/NRD90M/G610FDDU1BRG2:user/release-keys
+
+# D4RK OS crash-fix integration
+include packages/apps/ConfigCenter/product/d4rk_crash_fixes.mk
