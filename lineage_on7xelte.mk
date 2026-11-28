@@ -14,8 +14,6 @@
 # limitations under the License.
 #
 
-WITH_GAPPS := false
-WITH_GMS := false
 TARGET_FACE_UNLOCK_SUPPORTED := false
 # Inherit device configuration
 $(call inherit-product, device/samsung/on7xelte/device.mk)
@@ -33,7 +31,6 @@ PRODUCT_DEVICE := on7xelte
 PRODUCT_BRAND := Samsung
 PRODUCT_MODEL := Samsung Galaxy J7 Prime
 PRODUCT_MANUFACTURER := Samsung
-PRODUCT_GMS_CLIENTID_BASE := android-samsung
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
 	PRIVATE_BUILD_DESC="on7xeltedd-user 7.0 NRD90M G610FDDU1BRG2 release-keys"

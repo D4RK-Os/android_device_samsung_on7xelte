@@ -298,7 +298,5 @@ BOARD_HAVE_SAMSUNG_WIFI          := true
 # Inherit from the proprietary version
 -include vendor/samsung/on7xelte/BoardConfigVendor.mk
 
-# Build fingerprint Raven march 2022
-BUILD_FINGERPRINT := "google/raven/raven:13/TP1A.221005.002/9012097:user/release-keys"
 BUILD_BROKEN_MISSING_REQUIRED_MODULES := true
 BUILD_BROKEN_MISSING_REQUIRED_MODULES := true
